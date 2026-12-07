@@ -1,0 +1,392 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ParsiSMS 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: parsisms\n"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "ParsiSMS"
+msgstr "پارسی پیامک"
+
+msgid "When you place an order, your mobile number and the order details used in the SMS (such as your name, order number, total and tracking code) are sent to our SMS provider, Kavenegar (kavenegar.com), to deliver order notifications. A log of sent messages, including the mobile number, is kept on this site for 90 days."
+msgstr "هنگام ثبت سفارش، شماره موبایل شما و جزئیاتی از سفارش که در پیامک استفاده می‌شود (مانند نام، شماره سفارش، مبلغ و کد رهگیری) برای ارسال اطلاع‌رسانی سفارش به سرویس پیامک ما، کاوه‌نگار (kavenegar.com)، فرستاده می‌شود. گزارش پیامک‌های ارسالی، شامل شماره موبایل، به مدت ۹۰ روز در این سایت نگهداری می‌شود."
+
+msgid "Checking…"
+msgstr "در حال بررسی…"
+
+msgid "Connected"
+msgstr "متصل"
+
+msgid "Not connected"
+msgstr "متصل نیست"
+
+#, php-format
+msgid "Balance: %s Toman"
+msgstr "اعتبار: %s تومان"
+
+msgid "Sending…"
+msgstr "در حال ارسال…"
+
+msgid "Request failed."
+msgstr "درخواست انجام نشد."
+
+msgid "Loading…"
+msgstr "در حال بارگذاری…"
+
+msgid "Delete all SMS logs?"
+msgstr "همه‌ی گزارش‌های پیامک حذف شود؟"
+
+msgid "No template"
+msgstr "بدون قالب"
+
+msgid "Message ID"
+msgstr "شناسه‌ی پیام"
+
+msgid "Attempts"
+msgstr "تعداد تلاش"
+
+msgid "Sent values"
+msgstr "مقادیر ارسالی"
+
+msgid "Request"
+msgstr "درخواست"
+
+msgid "Response"
+msgstr "پاسخ"
+
+#, php-format
+msgid "Connected to Kavenegar. Balance: %s Toman."
+msgstr "اتصال به کاوه‌نگار برقرار است. اعتبار: %s تومان."
+
+#, php-format
+msgid "Key saved, but the connection failed: %s"
+msgstr "کلید ذخیره شد، ولی اتصال برقرار نشد: %s"
+
+msgid "Gateway"
+msgstr "درگاه"
+
+msgid "Notifications"
+msgstr "اعلان‌ها"
+
+msgid "Logs"
+msgstr "گزارش"
+
+msgid "Check again"
+msgstr "بررسی دوباره"
+
+msgid "Next: set up notifications →"
+msgstr "قدم بعد: تنظیم اعلان‌ها ←"
+
+msgid "Settings saved."
+msgstr "تنظیمات ذخیره شد."
+
+msgid "Get started in three steps"
+msgstr "راه‌اندازی در سه قدم"
+
+msgid "Copy your API key from the Kavenegar panel and save it below."
+msgstr "کلید API را از پنل کاوه‌نگار کپی کنید و در پایین ذخیره کنید."
+
+msgid "In Notifications, turn on the messages you need and pick a template for each."
+msgstr "در بخش اعلان‌ها پیامک‌های مورد نیاز را روشن کنید و برای هرکدام قالب انتخاب کنید."
+
+msgid "Use \"Test with latest order\" on each message to see it on your phone."
+msgstr "با دکمه‌ی «تست با آخرین سفارش» هر پیامک را روی گوشی خودتان ببینید."
+
+msgid "API key"
+msgstr "کلید API"
+
+msgid "Paste your API key"
+msgstr "کلید API را اینجا وارد کنید"
+
+msgid "A key is saved. To change it, paste the new key."
+msgstr "کلید ذخیره شده است. برای تغییر، کلید جدید را وارد کنید."
+
+msgid "Kavenegar panel → Account settings → API key."
+msgstr "پنل کاوه‌نگار ← تنظیمات حساب ← کلید API."
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Customer"
+msgstr "مشتری"
+
+msgid "Store manager"
+msgstr "مدیر فروشگاه"
+
+msgid "Messages will not be sent until the gateway is set up."
+msgstr "تا وقتی درگاه تنظیم نشود، پیامکی ارسال نمی‌شود."
+
+msgid "Set up gateway"
+msgstr "تنظیم درگاه"
+
+msgid "Refresh list"
+msgstr "به‌روزرسانی لیست"
+
+msgid "Could not load templates from Kavenegar. You can type template names instead."
+msgstr "دریافت قالب‌ها از کاوه‌نگار انجام نشد. می‌توانید نام قالب‌ها را دستی وارد کنید."
+
+msgid "Try again"
+msgstr "تلاش دوباره"
+
+msgid "Manager mobile numbers"
+msgstr "شماره موبایل مدیران"
+
+msgid "Separate numbers with commas."
+msgstr "شماره‌ها را با کاما از هم جدا کنید."
+
+msgid "Save changes"
+msgstr "ذخیره‌ی تغییرات"
+
+#, php-format
+msgid "Send: %s"
+msgstr "ارسال: %s"
+
+msgid "Template"
+msgstr "قالب"
+
+msgid "— Choose a template —"
+msgstr "— یک قالب انتخاب کنید —"
+
+msgid "(not found in account)"
+msgstr "(در حساب پیدا نشد)"
+
+msgid "Template name"
+msgstr "نام قالب"
+
+msgid "Spaces are sent as half-spaces (ZWNJ) in"
+msgstr "فاصله‌ها به نیم‌فاصله تبدیل می‌شوند در"
+
+msgid "(Kavenegar does not allow spaces there)."
+msgstr "(کاوه‌نگار در این‌ها فاصله قبول نمی‌کند)."
+
+msgid "Preview with your latest product"
+msgstr "پیش‌نمایش با آخرین محصول"
+
+msgid "Preview with your latest order"
+msgstr "پیش‌نمایش با آخرین سفارش"
+
+msgid "Choose a value for every token used in the template, or the gateway will reject the message."
+msgstr "برای همه‌ی توکن‌های قالب مقدار انتخاب کنید؛ وگرنه درگاه پیامک را رد می‌کند."
+
+msgid "Mobile"
+msgstr "شماره موبایل"
+
+msgid "Test with latest product"
+msgstr "تست با آخرین محصول"
+
+msgid "Test with latest order"
+msgstr "تست با آخرین سفارش"
+
+msgid "All statuses"
+msgstr "همه‌ی وضعیت‌ها"
+
+msgid "All messages"
+msgstr "همه‌ی پیامک‌ها"
+
+msgid "Test"
+msgstr "تست"
+
+msgid "Mobile or order number"
+msgstr "موبایل یا شماره سفارش"
+
+msgid "Filter"
+msgstr "فیلتر"
+
+msgid "No messages yet."
+msgstr "هنوز پیامکی ثبت نشده است."
+
+msgid "Date"
+msgstr "تاریخ"
+
+msgid "Recipient"
+msgstr "گیرنده"
+
+msgid "Message"
+msgstr "پیامک"
+
+msgid "Order"
+msgstr "سفارش"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Delete all logs"
+msgstr "حذف همه‌ی گزارش‌ها"
+
+msgid "Logs older than 90 days are deleted automatically."
+msgstr "گزارش‌های قدیمی‌تر از ۹۰ روز خودکار حذف می‌شوند."
+
+msgid "Queued"
+msgstr "در صف"
+
+msgid "Sending"
+msgstr "در حال ارسال"
+
+msgid "Sent"
+msgstr "ارسال شد"
+
+msgid "Failed"
+msgstr "ناموفق"
+
+msgid "Skipped"
+msgstr "رد شد"
+
+msgid "Permission denied."
+msgstr "دسترسی ندارید."
+
+msgid "Choose a template first."
+msgstr "اول یک قالب انتخاب کنید."
+
+msgid "Enter a valid mobile number."
+msgstr "یک شماره موبایل معتبر وارد کنید."
+
+msgid "Unknown message."
+msgstr "پیامک نامعتبر است."
+
+msgid "No product found to test with."
+msgstr "محصولی برای تست پیدا نشد."
+
+msgid "No order found to test with."
+msgstr "سفارشی برای تست پیدا نشد."
+
+msgid "Sent. Check the phone."
+msgstr "ارسال شد. گوشی را بررسی کنید."
+
+#, php-format
+msgid "Failed: %s"
+msgstr "ناموفق: %s"
+
+msgid "Not found."
+msgstr "پیدا نشد."
+
+msgid "No valid mobile number."
+msgstr "شماره موبایل معتبری وجود ندارد."
+
+msgid "Template name is not set."
+msgstr "نام قالب تنظیم نشده است."
+
+msgid "Manual message"
+msgstr "پیامک دستی"
+
+#, php-format
+msgid "SMS sent (%1$s) to %2$s."
+msgstr "پیامک (%1$s) به %2$s ارسال شد."
+
+#, php-format
+msgid "SMS failed (%1$s) to %2$s: %3$s"
+msgstr "ارسال پیامک (%1$s) به %2$s ناموفق بود: %3$s"
+
+msgid "SMS"
+msgstr "پیامک"
+
+msgid "Customer mobile:"
+msgstr "موبایل مشتری:"
+
+msgid "none"
+msgstr "ندارد"
+
+msgid "Postal tracking code"
+msgstr "کد رهگیری پستی"
+
+msgid "Save & send"
+msgstr "ذخیره و ارسال"
+
+msgid "Set a template for the tracking-code message in SMS settings to send it."
+msgstr "برای ارسال، در تنظیمات پیامک برای پیامک کد رهگیری قالب تعیین کنید."
+
+msgid "Send a message now"
+msgstr "ارسال پیامک"
+
+msgid "Send"
+msgstr "ارسال"
+
+msgid "Tracking code saved."
+msgstr "کد رهگیری ذخیره شد."
+
+msgid "Enter a tracking code first."
+msgstr "اول کد رهگیری را وارد کنید."
+
+msgid "Not sent: check the mobile number and template. Details are in the SMS log."
+msgstr "ارسال نشد: شماره موبایل و قالب را بررسی کنید. جزئیات در گزارش پیامک است."
+
+msgid "SMS sent."
+msgstr "پیامک ارسال شد."
+
+msgid "Gateway did not answer; it will be retried automatically."
+msgstr "درگاه پاسخ نداد؛ ارسال خودکار دوباره انجام می‌شود."
+
+msgid "Order number"
+msgstr "شماره سفارش"
+
+msgid "Customer first name"
+msgstr "نام مشتری"
+
+msgid "Customer last name"
+msgstr "نام خانوادگی مشتری"
+
+msgid "Customer full name"
+msgstr "نام کامل مشتری"
+
+msgid "Order total"
+msgstr "مبلغ سفارش"
+
+msgid "Currency"
+msgstr "واحد پول"
+
+msgid "Order date (Solar)"
+msgstr "تاریخ سفارش (شمسی)"
+
+msgid "Order status"
+msgstr "وضعیت سفارش"
+
+msgid "Tracking code"
+msgstr "کد رهگیری"
+
+msgid "Product name"
+msgstr "نام محصول"
+
+msgid "Stock quantity"
+msgstr "تعداد موجودی"
+
+msgid "SKU"
+msgstr "شناسه محصول (SKU)"
+
+msgid "Site name"
+msgstr "نام سایت"
+
+#, php-format
+msgid "Order status: %s"
+msgstr "وضعیت سفارش: %s"
+
+msgid "New order"
+msgstr "سفارش جدید"
+
+msgid "Low stock"
+msgstr "کمبود موجودی"
+
+msgid "Out of stock"
+msgstr "اتمام موجودی"
+
+msgid "Kavenegar"
+msgstr "کاوه‌نگار"
+
+msgid "API key is not set."
+msgstr "کلید API تنظیم نشده است."
+
+#, php-format
+msgid "Unexpected response from gateway (HTTP %d)."
+msgstr "پاسخ نامعتبر از درگاه (HTTP %d)."
+
+msgid "Pattern-based SMS notifications for WooCommerce orders through Iranian SMS gateways (Kavenegar)."
+msgstr "اطلاع‌رسانی پیامکی سفارش‌های ووکامرس با پترن، از طریق درگاه‌های پیامکی ایرانی (کاوه‌نگار)."
+
+#, php-format
+msgid "%d template loaded from your Kavenegar account."
+msgid_plural "%d templates loaded from your Kavenegar account."
+msgstr[0] "%d قالب از حساب کاوه‌نگار شما دریافت شد."

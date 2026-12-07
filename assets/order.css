@@ -1,0 +1,8 @@
+.parsisms-box label { display: block; font-weight: 500; margin: 8px 0 4px; }
+.parsisms-box__phone { margin-top: 0; }
+.parsisms-box__actions { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.parsisms-box hr { margin: 14px 0 6px; }
+.parsisms-box__result { margin: 10px 0 0; font-size: 12px; }
+.parsisms-box__result:empty { display: none; }
+.parsisms-box__result.is-ok { color: #00450c; }
+.parsisms-box__result.is-error { color: #b32d2e; }

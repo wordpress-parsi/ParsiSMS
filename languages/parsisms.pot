@@ -1,0 +1,387 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Domain: parsisms\n"
+
+msgid "Settings"
+msgstr ""
+
+msgid "ParsiSMS"
+msgstr ""
+
+msgid "When you place an order, your mobile number and the order details used in the SMS (such as your name, order number, total and tracking code) are sent to our SMS provider, Kavenegar (kavenegar.com), to deliver order notifications. A log of sent messages, including the mobile number, is kept on this site for 90 days."
+msgstr ""
+
+msgid "Checking…"
+msgstr ""
+
+msgid "Connected"
+msgstr ""
+
+msgid "Not connected"
+msgstr ""
+
+#, php-format
+msgid "Balance: %s Toman"
+msgstr ""
+
+msgid "Sending…"
+msgstr ""
+
+msgid "Request failed."
+msgstr ""
+
+msgid "Loading…"
+msgstr ""
+
+msgid "Delete all SMS logs?"
+msgstr ""
+
+msgid "No template"
+msgstr ""
+
+msgid "Message ID"
+msgstr ""
+
+msgid "Attempts"
+msgstr ""
+
+msgid "Sent values"
+msgstr ""
+
+msgid "Request"
+msgstr ""
+
+msgid "Response"
+msgstr ""
+
+#, php-format
+msgid "Connected to Kavenegar. Balance: %s Toman."
+msgstr ""
+
+#, php-format
+msgid "Key saved, but the connection failed: %s"
+msgstr ""
+
+msgid "Gateway"
+msgstr ""
+
+msgid "Notifications"
+msgstr ""
+
+msgid "Logs"
+msgstr ""
+
+msgid "Check again"
+msgstr ""
+
+msgid "Next: set up notifications →"
+msgstr ""
+
+msgid "Settings saved."
+msgstr ""
+
+msgid "Get started in three steps"
+msgstr ""
+
+msgid "Copy your API key from the Kavenegar panel and save it below."
+msgstr ""
+
+msgid "In Notifications, turn on the messages you need and pick a template for each."
+msgstr ""
+
+msgid "Use \"Test with latest order\" on each message to see it on your phone."
+msgstr ""
+
+msgid "API key"
+msgstr ""
+
+msgid "Paste your API key"
+msgstr ""
+
+msgid "A key is saved. To change it, paste the new key."
+msgstr ""
+
+msgid "Kavenegar panel → Account settings → API key."
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Customer"
+msgstr ""
+
+msgid "Store manager"
+msgstr ""
+
+msgid "Messages will not be sent until the gateway is set up."
+msgstr ""
+
+msgid "Set up gateway"
+msgstr ""
+
+msgid "Refresh list"
+msgstr ""
+
+msgid "Could not load templates from Kavenegar. You can type template names instead."
+msgstr ""
+
+msgid "Try again"
+msgstr ""
+
+msgid "Manager mobile numbers"
+msgstr ""
+
+msgid "Separate numbers with commas."
+msgstr ""
+
+msgid "Save changes"
+msgstr ""
+
+#, php-format
+msgid "Send: %s"
+msgstr ""
+
+msgid "Template"
+msgstr ""
+
+msgid "— Choose a template —"
+msgstr ""
+
+msgid "(not found in account)"
+msgstr ""
+
+msgid "Template name"
+msgstr ""
+
+msgid "Spaces are sent as half-spaces (ZWNJ) in"
+msgstr ""
+
+msgid "(Kavenegar does not allow spaces there)."
+msgstr ""
+
+msgid "Preview with your latest product"
+msgstr ""
+
+msgid "Preview with your latest order"
+msgstr ""
+
+msgid "Choose a value for every token used in the template, or the gateway will reject the message."
+msgstr ""
+
+msgid "Mobile"
+msgstr ""
+
+msgid "Test with latest product"
+msgstr ""
+
+msgid "Test with latest order"
+msgstr ""
+
+msgid "All statuses"
+msgstr ""
+
+msgid "All messages"
+msgstr ""
+
+msgid "Test"
+msgstr ""
+
+msgid "Mobile or order number"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "No messages yet."
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Recipient"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Delete all logs"
+msgstr ""
+
+msgid "Logs older than 90 days are deleted automatically."
+msgstr ""
+
+msgid "Queued"
+msgstr ""
+
+msgid "Sending"
+msgstr ""
+
+msgid "Sent"
+msgstr ""
+
+msgid "Failed"
+msgstr ""
+
+msgid "Skipped"
+msgstr ""
+
+msgid "Permission denied."
+msgstr ""
+
+msgid "Choose a template first."
+msgstr ""
+
+msgid "Enter a valid mobile number."
+msgstr ""
+
+msgid "Unknown message."
+msgstr ""
+
+msgid "No product found to test with."
+msgstr ""
+
+msgid "No order found to test with."
+msgstr ""
+
+msgid "Sent. Check the phone."
+msgstr ""
+
+#, php-format
+msgid "Failed: %s"
+msgstr ""
+
+msgid "Not found."
+msgstr ""
+
+msgid "No valid mobile number."
+msgstr ""
+
+msgid "Template name is not set."
+msgstr ""
+
+msgid "Manual message"
+msgstr ""
+
+#, php-format
+msgid "SMS sent (%1$s) to %2$s."
+msgstr ""
+
+#, php-format
+msgid "SMS failed (%1$s) to %2$s: %3$s"
+msgstr ""
+
+msgid "SMS"
+msgstr ""
+
+msgid "Customer mobile:"
+msgstr ""
+
+msgid "none"
+msgstr ""
+
+msgid "Postal tracking code"
+msgstr ""
+
+msgid "Save & send"
+msgstr ""
+
+msgid "Set a template for the tracking-code message in SMS settings to send it."
+msgstr ""
+
+msgid "Send a message now"
+msgstr ""
+
+msgid "Send"
+msgstr ""
+
+msgid "Tracking code saved."
+msgstr ""
+
+msgid "Enter a tracking code first."
+msgstr ""
+
+msgid "Not sent: check the mobile number and template. Details are in the SMS log."
+msgstr ""
+
+msgid "SMS sent."
+msgstr ""
+
+msgid "Gateway did not answer; it will be retried automatically."
+msgstr ""
+
+msgid "Order number"
+msgstr ""
+
+msgid "Customer first name"
+msgstr ""
+
+msgid "Customer last name"
+msgstr ""
+
+msgid "Customer full name"
+msgstr ""
+
+msgid "Order total"
+msgstr ""
+
+msgid "Currency"
+msgstr ""
+
+msgid "Order date (Solar)"
+msgstr ""
+
+msgid "Order status"
+msgstr ""
+
+msgid "Tracking code"
+msgstr ""
+
+msgid "Product name"
+msgstr ""
+
+msgid "Stock quantity"
+msgstr ""
+
+msgid "SKU"
+msgstr ""
+
+msgid "Site name"
+msgstr ""
+
+#, php-format
+msgid "Order status: %s"
+msgstr ""
+
+msgid "New order"
+msgstr ""
+
+msgid "Low stock"
+msgstr ""
+
+msgid "Out of stock"
+msgstr ""
+
+msgid "Kavenegar"
+msgstr ""
+
+msgid "API key is not set."
+msgstr ""
+
+#, php-format
+msgid "Unexpected response from gateway (HTTP %d)."
+msgstr ""
+
+msgid "Pattern-based SMS notifications for WooCommerce orders through Iranian SMS gateways (Kavenegar)."
+msgstr ""
+
+#, php-format
+msgid "%d template loaded from your Kavenegar account."
+msgid_plural "%d templates loaded from your Kavenegar account."
+msgstr[0] ""
