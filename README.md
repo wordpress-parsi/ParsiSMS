@@ -15,6 +15,15 @@
 ## چرا پارسی پیامک؟
 بیشتر افزونه‌های پیامک ووکامرس صفحه‌های تنظیمات شلوغ دارند و برای هر پنل باید فرمت متفاوتی را یاد بگیرید. پارسی پیامک برای این ساخته شده که راه‌اندازی پیامک سفارش چند دقیقه طول بکشد و بعد از آن نیازی به فکر کردن درباره‌اش نباشد.
 
+### سبک و سریع، بدون سنگین کردن سایت
+برخلاف بسیاری از افزونه‌های پیامک، پارسی پیامک سایت و وردپرس شما را سنگین نمی‌کند. از روز اول عملکرد در اولویت توسعه بوده و افزونه با روش‌های جدید و استاندارد وردپرس نوشته شده است:
+
+- **هیچ باری روی صفحه‌های سایت نیست:** افزونه هیچ فایل CSS یا جاوااسکریپتی در سایت بارگذاری نمی‌کند و بازدیدکننده‌ها اصلاً متوجه حضورش نمی‌شوند. فایل‌هایش فقط در صفحهٔ تنظیمات خودش و صفحهٔ سفارش در پیشخوان بارگذاری می‌شوند.
+- **خرید مشتری منتظر پیامک نمی‌ماند:** پیامک‌ها در پس‌زمینه با Action Scheduler (که همراه ووکامرس نصب است) ارسال می‌شوند. اگر پنل پیامک کند باشد یا قطع شود، تکمیل سفارش کند نمی‌شود.
+- **جدول جداگانه برای لاگ‌ها:** لاگ پیامک‌ها در جدول اختصاصی خود افزونه ذخیره می‌شود، نه در جدول‌های اصلی وردپرس، و لاگ‌های قدیمی‌تر از ۹۰ روز خودکار پاک می‌شوند تا دیتابیس بزرگ نشود.
+- **درخواست کم به پنل:** لیست قالب‌ها و اعتبار پنل کش می‌شوند و فقط وقتی لازم است دوباره از پنل گرفته می‌شوند.
+- **کد سبک و امروزی:** جاوااسکریپت بدون jQuery و هر کتابخانهٔ دیگری نوشته شده، کوئری‌ها آماده‌سازی‌شده‌اند و افزونه با HPOS ووکامرس سازگار است.
+
 ### رایگان، متن‌باز و همیشه در حال توسعه
 پارسی پیامک **کاملاً رایگان و متن‌باز** است و برای همیشه رایگان می‌ماند؛ نسخهٔ پولی، قفل امکانات یا هزینهٔ پنهانی وجود ندارد.
 
@@ -50,10 +59,12 @@
 | آی‌پی‌پنل (Edge API، و پنل‌های ساخته‌شده روی آی‌پی‌پنل) | کلید API و خط ارسال | ✓ | |
 | SMS.ir | کلید API | ✓ | ✓ |
 
+**پنل‌های دیگر هم به‌زودی اضافه می‌شوند.** اگر پنل شما در این لیست نیست، کافی است از طریق [Issues](https://github.com/wordpress-parsi/parsisms/issues) درخواست بدهید؛ پنل‌های درخواستی خیلی زود به افزونه اضافه می‌شوند.
+
 هر پنل متغیرها را به شکل خودش می‌نویسد: `%token` در کاوه‌نگار، `%name%` در آی‌پی‌پنل، `{0}` در ملی پیامک و `#NAME#` در SMS.ir. پارسی پیامک همهٔ این شکل‌ها را می‌شناسد و لازم نیست چیزی از آن‌ها بدانید.
 
 ## توسعه مداوم
-پنل‌های بیشتری در راه‌اند. اگر از پنلی استفاده می‌کنید که هنوز اضافه نشده، یک [Issue](https://github.com/wordpress-parsi/parsisms/issues) باز کنید و لینک مستندات API آن را بفرستید.
+پارسی پیامک یک پروژهٔ فعال است و پنل‌ها و امکانات جدید مرتب به آن اضافه می‌شوند. برای درخواست پنل جدید یک [Issue](https://github.com/wordpress-parsi/parsisms/issues) باز کنید و اگر لینک مستندات API آن را دارید، بفرستید تا کار سریع‌تر پیش برود.
 
 ## مشارکت‌کنندگان
 پارسی پیامک حاصل کار همهٔ این افراد است. از همه‌شان ممنونیم 💙
@@ -81,11 +92,22 @@ ParsiSMS is a free and open-source WooCommerce plugin that sends order notificat
 - PHP 7.4+
 - An account on one of the supported SMS panels
 
+## Lightweight by Design
+Unlike many SMS plugins, ParsiSMS does not slow down your site. Performance has been a priority from the start, and the plugin is written with modern WordPress practices:
+
+- **Nothing loads on your storefront.** No CSS or JavaScript is added to the public site. The plugin's files load only on its own settings page and the order screen.
+- **Checkout never waits for an SMS.** Messages are sent in the background with Action Scheduler (bundled with WooCommerce), so a slow or unreachable SMS panel never delays an order.
+- **Its own log table.** Logs live in a dedicated table, not in WordPress core tables, and entries older than 90 days are removed automatically.
+- **Few requests to the panel.** Template lists and balance are cached and fetched again only when needed.
+- **Modern, lean code.** Vanilla JavaScript with no jQuery or other libraries, prepared queries, and HPOS compatibility.
+
 ## Supported SMS Panels
 - Kavenegar
 - MeliPayamak (shared service line patterns)
 - IPPanel (Edge API, also panels built on IPPanel)
 - SMS.ir (including creating and editing templates from the plugin)
+
+More panels are coming soon. If yours is missing, [open an issue](https://github.com/wordpress-parsi/parsisms/issues) to request it, and it will be added quickly.
 
 ## Messages
 ### Customer
