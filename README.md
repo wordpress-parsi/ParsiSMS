@@ -47,21 +47,22 @@
 - ارسال دستی هر پیامک از صفحهٔ سفارش
 - تست هر پیامک با اطلاعات واقعی آخرین سفارش یا محصول
 - بارگذاری قالب‌های تأییدشده از حساب پنل و پیش‌نمایش زندهٔ پیامک
-- ساخت و ویرایش قالب از داخل افزونه با متن آماده برای هر پیامک (SMS.ir)، همراه با نمایش وضعیت بررسی قالب (در انتظار تأیید، تأیید یا رد با دلیل) که خودکار به‌روز می‌شود
+- ساخت و ویرایش قالب از داخل افزونه با متن آماده برای هر پیامک (کاوه‌نگار، آی‌پی‌پنل و SMS.ir)، همراه با نمایش وضعیت بررسی قالب (در انتظار تأیید، تأیید یا رد با دلیل) که خودکار به‌روز می‌شود، و حذف قالب‌های ردشده
 - نمایش وضعیت اتصال و اعتبار پنل
 - لاگ کامل پیامک‌ها با درخواست و پاسخ خام پنل، جست‌وجو و فیلتر؛ لاگ‌های قدیمی‌تر از ۹۰ روز خودکار پاک می‌شوند
 
 ## پنل‌های پشتیبانی‌شده
-| پنل | ورود | لیست قالب‌ها | ساخت و ویرایش قالب |
+| پنل | ورود | لیست قالب‌ها | ساخت، ویرایش و حذف قالب |
 |---|---|---|---|
-| کاوه‌نگار | کلید API | ✓ | |
+| کاوه‌نگار | کلید API | ✓ | ✓ |
 | ملی پیامک (خط خدماتی اشتراکی) | نام کاربری و رمز | (متن قالب را وارد می‌کنید) | |
-| آی‌پی‌پنل (Edge API، و پنل‌های ساخته‌شده روی آی‌پی‌پنل) | کلید API و خط ارسال | ✓ | |
+| آی‌پی‌پنل (Edge API) | کلید API (خط ارسال اختیاری) | ✓ | ✓ |
+| مدیانا | کلید API (خط ارسال اختیاری) | ✓ | ساخت ✓ (ویرایش و حذف در API نیست) |
 | SMS.ir | کلید API | ✓ | ✓ |
 
 **پنل‌های دیگر هم به‌زودی اضافه می‌شوند.** اگر پنل شما در این لیست نیست، کافی است از طریق [Issues](https://github.com/wordpress-parsi/parsisms/issues) درخواست بدهید؛ پنل‌های درخواستی خیلی زود به افزونه اضافه می‌شوند.
 
-هر پنل متغیرها را به شکل خودش می‌نویسد: `%token` در کاوه‌نگار، `%name%` در آی‌پی‌پنل، `{0}` در ملی پیامک و `#NAME#` در SMS.ir. پارسی پیامک همهٔ این شکل‌ها را می‌شناسد و لازم نیست چیزی از آن‌ها بدانید.
+هر پنل متغیرها را به شکل خودش می‌نویسد: `%token` در کاوه‌نگار، `%name%` در آی‌پی‌پنل، `{{token1}}` در مدیانا، `{0}` در ملی پیامک و `#NAME#` در SMS.ir. پارسی پیامک همهٔ این شکل‌ها را می‌شناسد و لازم نیست چیزی از آن‌ها بدانید.
 
 ## توسعه مداوم
 پارسی پیامک یک پروژهٔ فعال است و پنل‌ها و امکانات جدید مرتب به آن اضافه می‌شوند. برای درخواست پنل جدید یک [Issue](https://github.com/wordpress-parsi/parsisms/issues) باز کنید و اگر لینک مستندات API آن را دارید، بفرستید تا کار سریع‌تر پیش برود.
@@ -102,10 +103,11 @@ Unlike many SMS plugins, ParsiSMS does not slow down your site. Performance has 
 - **Modern, lean code.** Vanilla JavaScript with no jQuery or other libraries, prepared queries, and HPOS compatibility.
 
 ## Supported SMS Panels
-- Kavenegar
+- Kavenegar (including creating, editing and deleting rejected templates from the plugin)
 - MeliPayamak (shared service line patterns)
-- IPPanel (Edge API, also panels built on IPPanel)
-- SMS.ir (including creating and editing templates from the plugin)
+- IPPanel (Edge API; sender line optional, IPPanel's shared pattern line by default; including creating, editing and deleting rejected patterns)
+- Mediana (sender line optional, Mediana's shared service line by default; pattern list and creating patterns from the plugin)
+- SMS.ir (including creating, editing and deleting rejected templates from the plugin)
 
 More panels are coming soon. If yours is missing, [open an issue](https://github.com/wordpress-parsi/parsisms/issues) to request it, and it will be added quickly.
 
