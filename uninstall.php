@@ -15,6 +15,9 @@ $wpdb->query( $wpdb->prepare( 'DROP TABLE IF EXISTS %i', $wpdb->prefix . 'parsis
 delete_option( 'parsisms_settings' );
 delete_option( 'parsisms_db_version' );
 delete_transient( 'parsisms_balance' );
+foreach ( array( 'kavenegar', 'melipayamak', 'ippanel', 'mediana', 'smsir' ) as $parsisms_gateway ) {
+	delete_transient( 'parsisms_tpl2_' . $parsisms_gateway );
+}
 wp_clear_scheduled_hook( 'parsisms_purge_logs' );
 
 if ( function_exists( 'as_unschedule_all_actions' ) ) {

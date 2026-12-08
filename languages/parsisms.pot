@@ -9,7 +9,8 @@ msgstr ""
 msgid "ParsiSMS"
 msgstr ""
 
-msgid "When you place an order, your mobile number and the order details used in the SMS (such as your name, order number, total and tracking code) are sent to our SMS provider, Kavenegar (kavenegar.com), to deliver order notifications. A log of sent messages, including the mobile number, is kept on this site for 90 days."
+#, php-format
+msgid "When you place an order, your mobile number and the order details used in the SMS (such as your name, order number, total and tracking code) are sent to our SMS provider, %s, to deliver order notifications. A log of sent messages, including the mobile number, is kept on this site for 90 days."
 msgstr ""
 
 msgid "Checking…"
@@ -21,10 +22,6 @@ msgstr ""
 msgid "Not connected"
 msgstr ""
 
-#, php-format
-msgid "Balance: %s Toman"
-msgstr ""
-
 msgid "Sending…"
 msgstr ""
 
@@ -34,10 +31,66 @@ msgstr ""
 msgid "Loading…"
 msgstr ""
 
+#, php-format
+msgid "Delete the rejected template “%s” from your SMS panel? This cannot be undone."
+msgstr ""
+
+#, php-format
+msgid "%d other messages use it too and will be left without a template."
+msgstr ""
+
+msgid "New template for the panel"
+msgstr ""
+
+#, php-format
+msgid "Edit template: %s"
+msgstr ""
+
+#, php-format
+msgid "%1$s characters, %2$s SMS (before values are filled in)"
+msgstr ""
+
+msgid "Fetching…"
+msgstr ""
+
+msgid "Deleting…"
+msgstr ""
+
 msgid "Delete all SMS logs?"
 msgstr ""
 
 msgid "No template"
+msgstr ""
+
+msgid "(waiting for approval)"
+msgstr ""
+
+msgid "(rejected)"
+msgstr ""
+
+msgid "Waiting for the panel to approve this template. This page checks again every minute."
+msgstr ""
+
+#, php-format
+msgid "The panel rejected this template: %s"
+msgstr ""
+
+msgid "Fix it with “Edit this template” below and submit it again."
+msgstr ""
+
+msgid "The panel rejected this template."
+msgstr ""
+
+msgid "The panel rejected this template. Edit it or choose another one."
+msgstr ""
+
+msgid "Approved by the panel. Messages can be sent with this template."
+msgstr ""
+
+msgid "waiting for approval"
+msgstr ""
+
+msgid "rejected"
 msgstr ""
 
 msgid "Message ID"
@@ -55,12 +108,31 @@ msgstr ""
 msgid "Response"
 msgstr ""
 
-#, php-format
-msgid "Connected to Kavenegar. Balance: %s Toman."
+msgid "Saved. Fill in all fields to connect."
 msgstr ""
 
 #, php-format
-msgid "Key saved, but the connection failed: %s"
+msgid "Connected to %1$s. %2$s"
+msgstr ""
+
+#, php-format
+msgid "Saved, but the connection failed: %s"
+msgstr ""
+
+#, php-format
+msgid "Balance: %s SMS"
+msgstr ""
+
+#, php-format
+msgid "Balance: %s Toman"
+msgstr ""
+
+#, php-format
+msgid "Balance: %s Rial"
+msgstr ""
+
+#, php-format
+msgid "Balance: %s"
 msgstr ""
 
 msgid "Gateway"
@@ -84,7 +156,7 @@ msgstr ""
 msgid "Get started in three steps"
 msgstr ""
 
-msgid "Copy your API key from the Kavenegar panel and save it below."
+msgid "Choose your SMS panel and enter its connection details below."
 msgstr ""
 
 msgid "In Notifications, turn on the messages you need and pick a template for each."
@@ -93,16 +165,10 @@ msgstr ""
 msgid "Use \"Test with latest order\" on each message to see it on your phone."
 msgstr ""
 
-msgid "API key"
+msgid "SMS panel"
 msgstr ""
 
-msgid "Paste your API key"
-msgstr ""
-
-msgid "A key is saved. To change it, paste the new key."
-msgstr ""
-
-msgid "Kavenegar panel → Account settings → API key."
+msgid "Saved. To change it, enter a new value."
 msgstr ""
 
 msgid "Save"
@@ -123,7 +189,8 @@ msgstr ""
 msgid "Refresh list"
 msgstr ""
 
-msgid "Could not load templates from Kavenegar. You can type template names instead."
+#, php-format
+msgid "Could not load templates from %s. You can enter them by hand instead."
 msgstr ""
 
 msgid "Try again"
@@ -142,16 +209,59 @@ msgstr ""
 msgid "Send: %s"
 msgstr ""
 
-msgid "Template"
-msgstr ""
-
 msgid "— Choose a template —"
 msgstr ""
 
 msgid "(not found in account)"
 msgstr ""
 
-msgid "Template name"
+msgid "Not in the list? Enter a pattern code…"
+msgstr ""
+
+msgid "Pattern code"
+msgstr ""
+
+msgid "Fetch pattern"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "The panel lists only its newest patterns. Enter the code of an older one to use it."
+msgstr ""
+
+msgid "Edit this template"
+msgstr ""
+
+msgid "Delete this template"
+msgstr ""
+
+msgid "+ Create a new template in the panel"
+msgstr ""
+
+msgid "Template text"
+msgstr ""
+
+msgid "Fixed last line, added automatically"
+msgstr ""
+
+msgid "After an edit the panel reviews the template again, and no SMS can be sent with it until it is approved."
+msgstr ""
+
+msgid "Submit to the panel"
+msgstr ""
+
+msgid "Save template in the panel"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+#, php-format
+msgid "Paste the text exactly as it is in your panel. Values written like %s are found automatically."
+msgstr ""
+
+msgid "Value of each variable"
 msgstr ""
 
 msgid "Spaces are sent as half-spaces (ZWNJ) in"
@@ -176,6 +286,10 @@ msgid "Test with latest product"
 msgstr ""
 
 msgid "Test with latest order"
+msgstr ""
+
+#, php-format
+msgid "%1$s, your order %2$s has been shipped."
 msgstr ""
 
 msgid "All statuses"
@@ -250,11 +364,35 @@ msgstr ""
 msgid "No order found to test with."
 msgstr ""
 
+msgid "Not sent: check the mobile number and template. Details are in the SMS log."
+msgstr ""
+
 msgid "Sent. Check the phone."
 msgstr ""
 
 #, php-format
 msgid "Failed: %s"
+msgstr ""
+
+msgid "Enter the pattern code."
+msgstr ""
+
+msgid "This SMS panel does not support deleting templates."
+msgstr ""
+
+msgid "Only templates the panel rejected can be deleted here. Delete other templates in your panel."
+msgstr ""
+
+msgid "The template was deleted from the panel."
+msgstr ""
+
+msgid "Enter a title and the template text."
+msgstr ""
+
+msgid "Template updated in the panel. It can be used again once the panel approves it."
+msgstr ""
+
+msgid "Template sent to the panel. It can be used once the panel approves it. Save changes to keep this choice."
 msgstr ""
 
 msgid "Not found."
@@ -307,9 +445,6 @@ msgstr ""
 msgid "Enter a tracking code first."
 msgstr ""
 
-msgid "Not sent: check the mobile number and template. Details are in the SMS log."
-msgstr ""
-
 msgid "SMS sent."
 msgstr ""
 
@@ -355,33 +490,174 @@ msgstr ""
 msgid "Site name"
 msgstr ""
 
+msgid "API key"
+msgstr ""
+
+msgid "Paste your API key"
+msgstr ""
+
+msgid "Template"
+msgstr ""
+
+msgid "This SMS panel does not support creating templates from the plugin."
+msgstr ""
+
+msgid "This SMS panel does not support editing templates from the plugin."
+msgstr ""
+
+msgid "Title in the panel"
+msgstr ""
+
+msgid "The panel reviews every new template before it can be used; avoid links and advertising."
+msgstr ""
+
+msgid "Template not found."
+msgstr ""
+
 #, php-format
 msgid "Order status: %s"
+msgstr ""
+
+#, php-format
+msgid "Dear {full_name},\nyour order {order_number} is now \"%s\".\n{site_name}"
+msgstr ""
+
+msgid "Dear {full_name},\nyour order {order_number} has been shipped.\nTracking code: {tracking_code}\n{site_name}"
 msgstr ""
 
 msgid "New order"
 msgstr ""
 
+msgid "New order {order_number}\nCustomer: {full_name}\nTotal: {order_total}\n{site_name}"
+msgstr ""
+
 msgid "Low stock"
+msgstr ""
+
+msgid "Low stock: {product_name}\nRemaining: {stock}\n{site_name}"
 msgstr ""
 
 msgid "Out of stock"
 msgstr ""
 
-msgid "Kavenegar"
+msgid "Out of stock: {product_name}\n{site_name}"
+msgstr ""
+
+msgid "Mediana"
+msgstr ""
+
+msgid "Mediana panel → Developers → API keys."
+msgstr ""
+
+msgid "Sender line (optional)"
+msgstr ""
+
+msgid "Leave empty to send from Mediana’s shared service line. Fill it only to send from a line of your own."
+msgstr ""
+
+msgid "This pattern cannot be used for order messages."
+msgstr ""
+
+msgid "Mediana reviews every new pattern before it can be used. Your store name and address must be in the text, not as variables."
+msgstr ""
+
+msgid "The panel did not return the new pattern code."
+msgstr ""
+
+msgid "Unexpected response from gateway."
 msgstr ""
 
 msgid "API key is not set."
+msgstr ""
+
+msgid "The API key was not accepted."
 msgstr ""
 
 #, php-format
 msgid "Unexpected response from gateway (HTTP %d)."
 msgstr ""
 
+msgid "Kavenegar"
+msgstr ""
+
+msgid "Kavenegar panel → Account settings → API key."
+msgstr ""
+
+msgid "Template name"
+msgstr ""
+
+msgid "English letters and digits only, without spaces or underscores. It cannot be changed later."
+msgstr ""
+
+msgid "Kavenegar reviews every new template before it can be used. It must be in Persian, name your store and must not be advertising."
+msgstr ""
+
+#, php-format
+msgid "Kavenegar templates must contain %token."
+msgstr ""
+
+msgid "IPPanel"
+msgstr ""
+
+msgid "IPPanel panel → Developers → API key (Edge)."
+msgstr ""
+
+msgid "Leave empty to send from IPPanel’s shared pattern line (3000505). Fill it only to send from a line of your own."
+msgstr ""
+
+msgid "The panel reviews every new pattern before it can be used. Your store name and address must be in the text, not as variables, and it must not be advertising."
+msgstr ""
+
+msgid "MeliPayamak"
+msgstr ""
+
+msgid "Panel username"
+msgstr ""
+
+msgid "Password or API key"
+msgstr ""
+
+msgid "Your panel password, or the API key from Developers → Web service settings (used with the username)."
+msgstr ""
+
+msgid "Pattern code (bodyId)"
+msgstr ""
+
+msgid "Username or password is not set."
+msgstr ""
+
+#, php-format
+msgid "Error code %1$s: %2$s"
+msgstr ""
+
+msgid "SMS.ir"
+msgstr ""
+
+msgid "SMS.ir panel → Developers → API keys."
+msgstr ""
+
+msgid "Template ID"
+msgstr ""
+
+msgid "Unknown template."
+msgstr ""
+
+msgid "The template needs at least one value like #NAME#."
+msgstr ""
+
+msgid "The panel did not return a template id."
+msgstr ""
+
+msgid "SMS.ir reviews every new template before it can be used. A variable for the site such as #SITE# is not accepted."
+msgstr ""
+
+msgid "The panel did not delete the template."
+msgstr ""
+
 msgid "Pattern-based SMS notifications for WooCommerce orders through Iranian SMS gateways (Kavenegar)."
 msgstr ""
 
 #, php-format
-msgid "%d template loaded from your Kavenegar account."
-msgid_plural "%d templates loaded from your Kavenegar account."
+msgid "%1$d template loaded from your %2$s account."
+msgid_plural "%1$d templates loaded from your %2$s account."
 msgstr[0] ""

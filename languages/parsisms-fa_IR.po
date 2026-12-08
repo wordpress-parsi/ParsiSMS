@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: ParsiSMS 1.0.0\n"
+"Project-Id-Version: ParsiSMS 1.1.0\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -14,8 +14,9 @@ msgstr "تنظیمات"
 msgid "ParsiSMS"
 msgstr "پارسی پیامک"
 
-msgid "When you place an order, your mobile number and the order details used in the SMS (such as your name, order number, total and tracking code) are sent to our SMS provider, Kavenegar (kavenegar.com), to deliver order notifications. A log of sent messages, including the mobile number, is kept on this site for 90 days."
-msgstr "هنگام ثبت سفارش، شماره موبایل شما و جزئیاتی از سفارش که در پیامک استفاده می‌شود (مانند نام، شماره سفارش، مبلغ و کد رهگیری) برای ارسال اطلاع‌رسانی سفارش به سرویس پیامک ما، کاوه‌نگار (kavenegar.com)، فرستاده می‌شود. گزارش پیامک‌های ارسالی، شامل شماره موبایل، به مدت ۹۰ روز در این سایت نگهداری می‌شود."
+#, php-format
+msgid "When you place an order, your mobile number and the order details used in the SMS (such as your name, order number, total and tracking code) are sent to our SMS provider, %s, to deliver order notifications. A log of sent messages, including the mobile number, is kept on this site for 90 days."
+msgstr "هنگام ثبت سفارش، شماره موبایل شما و جزئیاتی از سفارش که در پیامک استفاده می‌شود (مانند نام، شماره سفارش، مبلغ و کد رهگیری) برای ارسال اطلاع‌رسانی سفارش به سرویس پیامک ما، %s، فرستاده می‌شود. گزارش پیامک‌های ارسالی، شامل شماره موبایل، به مدت ۹۰ روز در این سایت نگهداری می‌شود."
 
 msgid "Checking…"
 msgstr "در حال بررسی…"
@@ -26,10 +27,6 @@ msgstr "متصل"
 msgid "Not connected"
 msgstr "متصل نیست"
 
-#, php-format
-msgid "Balance: %s Toman"
-msgstr "اعتبار: %s تومان"
-
 msgid "Sending…"
 msgstr "در حال ارسال…"
 
@@ -39,11 +36,67 @@ msgstr "درخواست انجام نشد."
 msgid "Loading…"
 msgstr "در حال بارگذاری…"
 
+#, php-format
+msgid "Delete the rejected template “%s” from your SMS panel? This cannot be undone."
+msgstr "قالب ردشدهٔ «%s» از پنل پیامک حذف شود؟ این کار برگشت‌پذیر نیست."
+
+#, php-format
+msgid "%d other messages use it too and will be left without a template."
+msgstr "%d پیامک دیگر هم از این قالب استفاده می‌کنند و بدون قالب می‌مانند."
+
+msgid "New template for the panel"
+msgstr "قالب جدید برای پنل"
+
+#, php-format
+msgid "Edit template: %s"
+msgstr "ویرایش قالب: %s"
+
+#, php-format
+msgid "%1$s characters, %2$s SMS (before values are filled in)"
+msgstr "%1$s نویسه، %2$s پیامک (بدون مقدار متغیرها)"
+
+msgid "Fetching…"
+msgstr "در حال دریافت…"
+
+msgid "Deleting…"
+msgstr "در حال حذف…"
+
 msgid "Delete all SMS logs?"
 msgstr "همه‌ی گزارش‌های پیامک حذف شود؟"
 
 msgid "No template"
 msgstr "بدون قالب"
+
+msgid "(waiting for approval)"
+msgstr "(در انتظار تأیید)"
+
+msgid "(rejected)"
+msgstr "(رد شده)"
+
+msgid "Waiting for the panel to approve this template. This page checks again every minute."
+msgstr "این قالب در انتظار تأیید پنل است. این صفحه هر یک دقیقه دوباره بررسی می‌کند."
+
+#, php-format
+msgid "The panel rejected this template: %s"
+msgstr "پنل این قالب را رد کرد: %s"
+
+msgid "Fix it with “Edit this template” below and submit it again."
+msgstr "با «ویرایش این قالب» در پایین اصلاحش کنید و دوباره به پنل بفرستید."
+
+msgid "The panel rejected this template."
+msgstr "پنل این قالب را رد کرد."
+
+msgid "The panel rejected this template. Edit it or choose another one."
+msgstr "پنل این قالب را رد کرد. ویرایشش کنید یا قالب دیگری انتخاب کنید."
+
+msgid "Approved by the panel. Messages can be sent with this template."
+msgstr "پنل این قالب را تأیید کرد و پیامک‌ها با آن ارسال می‌شوند."
+
+msgid "waiting for approval"
+msgstr "در انتظار تأیید"
+
+msgid "rejected"
+msgstr "رد شده"
 
 msgid "Message ID"
 msgstr "شناسه‌ی پیام"
@@ -60,13 +113,32 @@ msgstr "درخواست"
 msgid "Response"
 msgstr "پاسخ"
 
-#, php-format
-msgid "Connected to Kavenegar. Balance: %s Toman."
-msgstr "اتصال به کاوه‌نگار برقرار است. اعتبار: %s تومان."
+msgid "Saved. Fill in all fields to connect."
+msgstr "ذخیره شد. برای اتصال، همه‌ی فیلدها را پر کنید."
 
 #, php-format
-msgid "Key saved, but the connection failed: %s"
-msgstr "کلید ذخیره شد، ولی اتصال برقرار نشد: %s"
+msgid "Connected to %1$s. %2$s"
+msgstr "اتصال به %1$s برقرار است. %2$s"
+
+#, php-format
+msgid "Saved, but the connection failed: %s"
+msgstr "ذخیره شد، ولی اتصال برقرار نشد: %s"
+
+#, php-format
+msgid "Balance: %s SMS"
+msgstr "اعتبار: %s پیامک"
+
+#, php-format
+msgid "Balance: %s Toman"
+msgstr "اعتبار: %s تومان"
+
+#, php-format
+msgid "Balance: %s Rial"
+msgstr "اعتبار: %s ریال"
+
+#, php-format
+msgid "Balance: %s"
+msgstr "اعتبار: %s"
 
 msgid "Gateway"
 msgstr "درگاه"
@@ -89,8 +161,8 @@ msgstr "تنظیمات ذخیره شد."
 msgid "Get started in three steps"
 msgstr "راه‌اندازی در سه قدم"
 
-msgid "Copy your API key from the Kavenegar panel and save it below."
-msgstr "کلید API را از پنل کاوه‌نگار کپی کنید و در پایین ذخیره کنید."
+msgid "Choose your SMS panel and enter its connection details below."
+msgstr "پنل پیامکتان را انتخاب کنید و اطلاعات اتصال آن را در پایین وارد کنید."
 
 msgid "In Notifications, turn on the messages you need and pick a template for each."
 msgstr "در بخش اعلان‌ها پیامک‌های مورد نیاز را روشن کنید و برای هرکدام قالب انتخاب کنید."
@@ -98,17 +170,11 @@ msgstr "در بخش اعلان‌ها پیامک‌های مورد نیاز را
 msgid "Use \"Test with latest order\" on each message to see it on your phone."
 msgstr "با دکمه‌ی «تست با آخرین سفارش» هر پیامک را روی گوشی خودتان ببینید."
 
-msgid "API key"
-msgstr "کلید API"
+msgid "SMS panel"
+msgstr "پنل پیامک"
 
-msgid "Paste your API key"
-msgstr "کلید API را اینجا وارد کنید"
-
-msgid "A key is saved. To change it, paste the new key."
-msgstr "کلید ذخیره شده است. برای تغییر، کلید جدید را وارد کنید."
-
-msgid "Kavenegar panel → Account settings → API key."
-msgstr "پنل کاوه‌نگار ← تنظیمات حساب ← کلید API."
+msgid "Saved. To change it, enter a new value."
+msgstr "ذخیره شده است. برای تغییر، مقدار جدید را وارد کنید."
 
 msgid "Save"
 msgstr "ذخیره"
@@ -128,8 +194,9 @@ msgstr "تنظیم درگاه"
 msgid "Refresh list"
 msgstr "به‌روزرسانی لیست"
 
-msgid "Could not load templates from Kavenegar. You can type template names instead."
-msgstr "دریافت قالب‌ها از کاوه‌نگار انجام نشد. می‌توانید نام قالب‌ها را دستی وارد کنید."
+#, php-format
+msgid "Could not load templates from %s. You can enter them by hand instead."
+msgstr "دریافت قالب‌ها از %s انجام نشد. می‌توانید آن‌ها را دستی وارد کنید."
 
 msgid "Try again"
 msgstr "تلاش دوباره"
@@ -147,17 +214,60 @@ msgstr "ذخیره‌ی تغییرات"
 msgid "Send: %s"
 msgstr "ارسال: %s"
 
-msgid "Template"
-msgstr "قالب"
-
 msgid "— Choose a template —"
 msgstr "— یک قالب انتخاب کنید —"
 
 msgid "(not found in account)"
 msgstr "(در حساب پیدا نشد)"
 
-msgid "Template name"
-msgstr "نام قالب"
+msgid "Not in the list? Enter a pattern code…"
+msgstr "در لیست نیست؟ کد پترن را وارد کنید…"
+
+msgid "Pattern code"
+msgstr "کد پترن"
+
+msgid "Fetch pattern"
+msgstr "دریافت پترن"
+
+msgid "Cancel"
+msgstr "انصراف"
+
+msgid "The panel lists only its newest patterns. Enter the code of an older one to use it."
+msgstr "پنل فقط پترن‌های جدیدتر را در لیست می‌آورد. برای استفاده از پترن قدیمی‌تر، کد آن را وارد کنید."
+
+msgid "Edit this template"
+msgstr "ویرایش این قالب"
+
+msgid "Delete this template"
+msgstr "حذف این قالب"
+
+msgid "+ Create a new template in the panel"
+msgstr "+ ساخت قالب جدید در پنل"
+
+msgid "Template text"
+msgstr "متن الگو"
+
+msgid "Fixed last line, added automatically"
+msgstr "خط آخر ثابت، خودکار اضافه می‌شود"
+
+msgid "After an edit the panel reviews the template again, and no SMS can be sent with it until it is approved."
+msgstr "بعد از ویرایش، قالب دوباره توسط پنل بررسی می‌شود و تا تأیید، پیامکی با آن ارسال نمی‌شود."
+
+msgid "Submit to the panel"
+msgstr "ثبت در پنل"
+
+msgid "Save template in the panel"
+msgstr "ذخیره‌ی قالب در پنل"
+
+msgid "Close"
+msgstr "بستن"
+
+#, php-format
+msgid "Paste the text exactly as it is in your panel. Values written like %s are found automatically."
+msgstr "متن را دقیقاً همان‌طور که در پنل ثبت شده وارد کنید. مقدارهایی مثل %s خودکار تشخیص داده می‌شوند."
+
+msgid "Value of each variable"
+msgstr "مقدار هر متغیر"
 
 msgid "Spaces are sent as half-spaces (ZWNJ) in"
 msgstr "فاصله‌ها به نیم‌فاصله تبدیل می‌شوند در"
@@ -182,6 +292,10 @@ msgstr "تست با آخرین محصول"
 
 msgid "Test with latest order"
 msgstr "تست با آخرین سفارش"
+
+#, php-format
+msgid "%1$s, your order %2$s has been shipped."
+msgstr "%1$s عزیز، سفارش %2$s شما ارسال شد."
 
 msgid "All statuses"
 msgstr "همه‌ی وضعیت‌ها"
@@ -255,12 +369,36 @@ msgstr "محصولی برای تست پیدا نشد."
 msgid "No order found to test with."
 msgstr "سفارشی برای تست پیدا نشد."
 
+msgid "Not sent: check the mobile number and template. Details are in the SMS log."
+msgstr "ارسال نشد: شماره موبایل و قالب را بررسی کنید. جزئیات در گزارش پیامک است."
+
 msgid "Sent. Check the phone."
 msgstr "ارسال شد. گوشی را بررسی کنید."
 
 #, php-format
 msgid "Failed: %s"
 msgstr "ناموفق: %s"
+
+msgid "Enter the pattern code."
+msgstr "کد پترن را وارد کنید."
+
+msgid "This SMS panel does not support deleting templates."
+msgstr "این پنل پیامک حذف قالب را پشتیبانی نمی‌کند."
+
+msgid "Only templates the panel rejected can be deleted here. Delete other templates in your panel."
+msgstr "از اینجا فقط قالب‌هایی که پنل رد کرده حذف می‌شوند. قالب‌های دیگر را از خود پنل حذف کنید."
+
+msgid "The template was deleted from the panel."
+msgstr "قالب از پنل حذف شد."
+
+msgid "Enter a title and the template text."
+msgstr "عنوان و متن قالب را وارد کنید."
+
+msgid "Template updated in the panel. It can be used again once the panel approves it."
+msgstr "قالب در پنل ویرایش شد و بعد از تأیید دوباره‌ی پنل قابل استفاده است."
+
+msgid "Template sent to the panel. It can be used once the panel approves it. Save changes to keep this choice."
+msgstr "قالب در پنل ثبت شد و بعد از تأیید پنل قابل استفاده است. برای نگه داشتن این انتخاب، تغییرات را ذخیره کنید."
 
 msgid "Not found."
 msgstr "پیدا نشد."
@@ -312,9 +450,6 @@ msgstr "کد رهگیری ذخیره شد."
 msgid "Enter a tracking code first."
 msgstr "اول کد رهگیری را وارد کنید."
 
-msgid "Not sent: check the mobile number and template. Details are in the SMS log."
-msgstr "ارسال نشد: شماره موبایل و قالب را بررسی کنید. جزئیات در گزارش پیامک است."
-
 msgid "SMS sent."
 msgstr "پیامک ارسال شد."
 
@@ -360,33 +495,174 @@ msgstr "شناسه محصول (SKU)"
 msgid "Site name"
 msgstr "نام سایت"
 
+msgid "API key"
+msgstr "کلید API"
+
+msgid "Paste your API key"
+msgstr "کلید API را اینجا وارد کنید"
+
+msgid "Template"
+msgstr "قالب"
+
+msgid "This SMS panel does not support creating templates from the plugin."
+msgstr "این پنل پیامک ساخت قالب از داخل افزونه را پشتیبانی نمی‌کند."
+
+msgid "This SMS panel does not support editing templates from the plugin."
+msgstr "این پنل پیامک ویرایش قالب از داخل افزونه را پشتیبانی نمی‌کند."
+
+msgid "Title in the panel"
+msgstr "عنوان در پنل"
+
+msgid "The panel reviews every new template before it can be used; avoid links and advertising."
+msgstr "پنل هر قالب جدید را پیش از استفاده بررسی می‌کند؛ از لینک و تبلیغ استفاده نکنید."
+
+msgid "Template not found."
+msgstr "قالب پیدا نشد."
+
 #, php-format
 msgid "Order status: %s"
 msgstr "وضعیت سفارش: %s"
 
+#, php-format
+msgid "Dear {full_name},\nyour order {order_number} is now \"%s\".\n{site_name}"
+msgstr "{full_name} عزیز،\nسفارش {order_number} شما در وضعیت «%s» قرار گرفت.\n{site_name}"
+
+msgid "Dear {full_name},\nyour order {order_number} has been shipped.\nTracking code: {tracking_code}\n{site_name}"
+msgstr "{full_name} عزیز،\nسفارش {order_number} شما ارسال شد.\nکد رهگیری: {tracking_code}\n{site_name}"
+
 msgid "New order"
 msgstr "سفارش جدید"
+
+msgid "New order {order_number}\nCustomer: {full_name}\nTotal: {order_total}\n{site_name}"
+msgstr "سفارش جدید {order_number}\nمشتری: {full_name}\nمبلغ: {order_total}\n{site_name}"
 
 msgid "Low stock"
 msgstr "کمبود موجودی"
 
+msgid "Low stock: {product_name}\nRemaining: {stock}\n{site_name}"
+msgstr "کمبود موجودی: {product_name}\nباقی‌مانده: {stock}\n{site_name}"
+
 msgid "Out of stock"
 msgstr "اتمام موجودی"
 
-msgid "Kavenegar"
-msgstr "کاوه‌نگار"
+msgid "Out of stock: {product_name}\n{site_name}"
+msgstr "اتمام موجودی: {product_name}\n{site_name}"
+
+msgid "Mediana"
+msgstr "مدیانا"
+
+msgid "Mediana panel → Developers → API keys."
+msgstr "پنل مدیانا ← توسعه‌دهندگان ← کلیدهای API."
+
+msgid "Sender line (optional)"
+msgstr "خط ارسال (اختیاری)"
+
+msgid "Leave empty to send from Mediana’s shared service line. Fill it only to send from a line of your own."
+msgstr "اگر خالی بماند، پیامک‌ها از خط خدماتی مدیانا ارسال می‌شوند. فقط اگر می‌خواهید از خط خودتان ارسال شود، آن را وارد کنید."
+
+msgid "This pattern cannot be used for order messages."
+msgstr "این پترن برای پیامک‌های سفارش قابل استفاده نیست."
+
+msgid "Mediana reviews every new pattern before it can be used. Your store name and address must be in the text, not as variables."
+msgstr "مدیانا هر پترن جدید را پیش از استفاده بررسی می‌کند. نام و آدرس فروشگاه باید در خود متن بیاید، نه به‌صورت متغیر."
+
+msgid "The panel did not return the new pattern code."
+msgstr "پنل کد پترن جدید را برنگرداند."
+
+msgid "Unexpected response from gateway."
+msgstr "پاسخ نامعتبر از پنل."
 
 msgid "API key is not set."
 msgstr "کلید API تنظیم نشده است."
+
+msgid "The API key was not accepted."
+msgstr "کلید API پذیرفته نشد."
 
 #, php-format
 msgid "Unexpected response from gateway (HTTP %d)."
 msgstr "پاسخ نامعتبر از درگاه (HTTP %d)."
 
+msgid "Kavenegar"
+msgstr "کاوه‌نگار"
+
+msgid "Kavenegar panel → Account settings → API key."
+msgstr "پنل کاوه‌نگار ← تنظیمات حساب ← کلید API."
+
+msgid "Template name"
+msgstr "نام قالب"
+
+msgid "English letters and digits only, without spaces or underscores. It cannot be changed later."
+msgstr "فقط حروف انگلیسی و عدد، بدون فاصله و _. بعداً قابل تغییر نیست."
+
+msgid "Kavenegar reviews every new template before it can be used. It must be in Persian, name your store and must not be advertising."
+msgstr "کاوه‌نگار هر الگوی جدید را پیش از استفاده بررسی می‌کند. متن باید فارسی باشد، نام فروشگاه در آن بیاید و تبلیغاتی نباشد."
+
+#, php-format
+msgid "Kavenegar templates must contain %token."
+msgstr "الگوهای کاوه‌نگار باید %token داشته باشند."
+
+msgid "IPPanel"
+msgstr "آی‌پی پنل"
+
+msgid "IPPanel panel → Developers → API key (Edge)."
+msgstr "پنل آی‌پی‌پنل ← توسعه‌دهندگان ← کلید API (Edge)."
+
+msgid "Leave empty to send from IPPanel’s shared pattern line (3000505). Fill it only to send from a line of your own."
+msgstr "اگر خالی بماند، پیامک‌ها از خط خدماتی پترن آی‌پی‌پنل (3000505) ارسال می‌شوند. فقط اگر می‌خواهید از خط خودتان ارسال شود، آن را وارد کنید."
+
+msgid "The panel reviews every new pattern before it can be used. Your store name and address must be in the text, not as variables, and it must not be advertising."
+msgstr "پنل هر پترن جدید را پیش از استفاده بررسی می‌کند. نام و آدرس فروشگاه باید در خود متن بیاید، نه به‌صورت متغیر، و متن تبلیغاتی نباشد."
+
+msgid "MeliPayamak"
+msgstr "ملی پیامک"
+
+msgid "Panel username"
+msgstr "نام کاربری پنل"
+
+msgid "Password or API key"
+msgstr "رمز عبور یا کلید API"
+
+msgid "Your panel password, or the API key from Developers → Web service settings (used with the username)."
+msgstr "رمز عبور پنل، یا کلید API از بخش توسعه‌دهندگان ← تنظیمات وب‌سرویس (همراه با نام کاربری استفاده می‌شود)."
+
+msgid "Pattern code (bodyId)"
+msgstr "کد الگو (bodyId)"
+
+msgid "Username or password is not set."
+msgstr "نام کاربری یا رمز عبور تنظیم نشده است."
+
+#, php-format
+msgid "Error code %1$s: %2$s"
+msgstr "کد خطا %1$s: %2$s"
+
+msgid "SMS.ir"
+msgstr "SMS.ir"
+
+msgid "SMS.ir panel → Developers → API keys."
+msgstr "پنل SMS.ir ← توسعه‌دهندگان ← کلیدهای API."
+
+msgid "Template ID"
+msgstr "شناسه قالب"
+
+msgid "Unknown template."
+msgstr "قالب نامعتبر است."
+
+msgid "The template needs at least one value like #NAME#."
+msgstr "قالب باید حداقل یک مقدار مثل #NAME# داشته باشد."
+
+msgid "The panel did not return a template id."
+msgstr "پنل شناسه‌ی قالب را برنگرداند."
+
+msgid "SMS.ir reviews every new template before it can be used. A variable for the site such as #SITE# is not accepted."
+msgstr "SMS.ir هر قالب جدید را پیش از استفاده بررسی می‌کند. متغیر سایت مثل #SITE# پذیرفته نمی‌شود."
+
+msgid "The panel did not delete the template."
+msgstr "پنل قالب را حذف نکرد."
+
 msgid "Pattern-based SMS notifications for WooCommerce orders through Iranian SMS gateways (Kavenegar)."
 msgstr "اطلاع‌رسانی پیامکی سفارش‌های ووکامرس با پترن، از طریق درگاه‌های پیامکی ایرانی (کاوه‌نگار)."
 
 #, php-format
-msgid "%d template loaded from your Kavenegar account."
-msgid_plural "%d templates loaded from your Kavenegar account."
-msgstr[0] "%d قالب از حساب کاوه‌نگار شما دریافت شد."
+msgid "%1$d template loaded from your %2$s account."
+msgid_plural "%1$d templates loaded from your %2$s account."
+msgstr[0] "%1$d قالب از حساب %2$s شما دریافت شد."

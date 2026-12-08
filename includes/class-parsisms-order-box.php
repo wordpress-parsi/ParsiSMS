@@ -57,8 +57,8 @@ class ParsiSMS_Order_Box {
 		if ( ! $screen || ! in_array( $screen->id, self::screens(), true ) ) {
 			return;
 		}
-		wp_enqueue_style( 'parsisms-order', PARSISMS_URL . 'assets/order.css', array(), PARSISMS_VERSION );
-		wp_enqueue_script( 'parsisms-order', PARSISMS_URL . 'assets/order.js', array(), PARSISMS_VERSION, true );
+		wp_enqueue_style( 'parsisms-order', PARSISMS_URL . 'assets/order.css', array(), parsisms_asset_version( 'order.css' ) );
+		wp_enqueue_script( 'parsisms-order', PARSISMS_URL . 'assets/order.js', array(), parsisms_asset_version( 'order.js' ), true );
 		wp_localize_script(
 			'parsisms-order',
 			'parsismsOrder',

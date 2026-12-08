@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       ParsiSMS
  * Plugin URI:        https://wordpress.org/plugins/parsisms/
- * Description:       Pattern-based SMS notifications for WooCommerce orders through Iranian SMS gateways (Kavenegar).
- * Version:           1.0.0
+ * Description:       Pattern-based SMS notifications for WooCommerce orders through Iranian SMS panels: Kavenegar, MeliPayamak, IPPanel, Mediana and SMS.ir.
+ * Version:           1.1.0
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -20,10 +20,22 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PARSISMS_VERSION', '1.0.0' );
+define( 'PARSISMS_VERSION', '1.1.0' );
 define( 'PARSISMS_FILE', __FILE__ );
 define( 'PARSISMS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'PARSISMS_URL', plugin_dir_url( __FILE__ ) );
+
+/**
+ * Version string for a file in assets/: the plugin version plus the file's
+ * modification time, so browsers and caches fetch it again after every change.
+ *
+ * @param string $file File name in assets/.
+ * @return string
+ */
+function parsisms_asset_version( $file ) {
+	$time = @filemtime( PARSISMS_DIR . 'assets/' . $file ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged -- A missing file just falls back to the plugin version.
+	return $time ? PARSISMS_VERSION . '.' . $time : PARSISMS_VERSION;
+}
 
 require_once PARSISMS_DIR . 'includes/class-parsisms-settings.php';
 require_once PARSISMS_DIR . 'includes/class-parsisms-jalali.php';
@@ -31,6 +43,10 @@ require_once PARSISMS_DIR . 'includes/class-parsisms-phone.php';
 require_once PARSISMS_DIR . 'includes/class-parsisms-logger.php';
 require_once PARSISMS_DIR . 'includes/class-parsisms-gateway.php';
 require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-kavenegar.php';
+require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-melipayamak.php';
+require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-ippanel.php';
+require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-mediana.php';
+require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-smsir.php';
 require_once PARSISMS_DIR . 'includes/class-parsisms-variables.php';
 require_once PARSISMS_DIR . 'includes/class-parsisms-events.php';
 require_once PARSISMS_DIR . 'includes/class-parsisms-sender.php';

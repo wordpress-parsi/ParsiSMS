@@ -34,7 +34,7 @@ class ParsiSMS_Sender {
 	 */
 	public static function queue_event( $event, $object, $phone, $schedule = true ) {
 		$config = ParsiSMS_Settings::event( $event );
-		$id     = self::create( $event, $object, $phone, $config['template'], $config['tokens'] );
+		$id     = self::create( $event, $object, $phone, $config['template'], $config['tokens'], $config['text'] );
 		if ( $id && $schedule ) {
 			self::schedule( $id );
 		}
@@ -49,9 +49,10 @@ class ParsiSMS_Sender {
 	 * @param string              $phone    Raw recipient.
 	 * @param string              $template Template name.
 	 * @param array               $tokens   Slot => variable key.
+	 * @param string              $text     Template text entered by the user (gateways that cannot list templates).
 	 * @return int Log id; 0 when the row was skipped.
 	 */
-	public static function create( $event, $object, $phone, $template, array $tokens ) {
+	public static function create( $event, $object, $phone, $template, array $tokens, $text = '' ) {
 		$order_id = $object instanceof WC_Order ? $object->get_id() : 0;
 		$template = trim( (string) $template );
 		$normal   = ParsiSMS_Phone::normalize( $phone );
@@ -71,10 +72,23 @@ class ParsiSMS_Sender {
 			return 0;
 		}
 
+		$gateway = ParsiSMS_Gateway::active();
+		$values  = self::build_values( $object, $tokens );
+
+		// Every value the template uses must be sent, or the gateway rejects the message.
+		foreach ( $gateway->required_slots( $template, $text ) as $slot ) {
+			if ( ! isset( $values[ $slot ] ) ) {
+				$values[ $slot ] = '-';
+			}
+		}
+
 		return ParsiSMS_Logger::insert(
 			$base + array(
 				'status' => 'queued',
-				'params' => array( 'values' => self::build_values( $object, $tokens ) ),
+				'params' => array(
+					'gateway' => $gateway->id(),
+					'values'  => $values,
+				),
 			)
 		);
 	}
@@ -88,11 +102,10 @@ class ParsiSMS_Sender {
 	 */
 	public static function build_values( $object, array $tokens ) {
 		$gateway = ParsiSMS_Gateway::active();
-		$slots   = $gateway->slots();
 		$values  = ParsiSMS_Variables::values( $object );
 		$out     = array();
 		foreach ( $tokens as $slot => $var ) {
-			if ( ! isset( $slots[ $slot ] ) || '' === (string) $var ) {
+			if ( '' === (string) $var || ! preg_match( '/^[A-Za-z0-9_]{1,40}$/', (string) $slot ) ) {
 				continue;
 			}
 			$out[ $slot ] = $gateway->prepare_value( $slot, isset( $values[ $var ] ) ? $values[ $var ] : '' );
@@ -130,7 +143,9 @@ class ParsiSMS_Sender {
 
 		$attempts = (int) $row['attempts'] + 1;
 		$values   = isset( $row['params']['values'] ) && is_array( $row['params']['values'] ) ? $row['params']['values'] : array();
-		$result   = ParsiSMS_Gateway::active()->send_pattern( $row['recipient'], $row['template'], $values );
+		// Send through the gateway the row was prepared for, even if the active one changed since.
+		$gateway  = isset( $row['params']['gateway'] ) ? ParsiSMS_Gateway::get( (string) $row['params']['gateway'] ) : ParsiSMS_Gateway::active();
+		$result   = $gateway->send_pattern( $row['recipient'], $row['template'], $values );
 
 		$update = array(
 			'attempts'   => $attempts,
