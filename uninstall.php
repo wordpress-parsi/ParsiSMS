@@ -18,6 +18,7 @@ delete_transient( 'parsisms_balance' );
 foreach ( array( 'kavenegar', 'melipayamak', 'ippanel', 'mediana', 'smsir' ) as $parsisms_gateway ) {
 	delete_transient( 'parsisms_tpl2_' . $parsisms_gateway );
 }
+delete_transient( 'parsisms_tpl2_farazsms' );
 wp_clear_scheduled_hook( 'parsisms_purge_logs' );
 
 if ( function_exists( 'as_unschedule_all_actions' ) ) {

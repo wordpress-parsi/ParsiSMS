@@ -47,6 +47,7 @@ require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-melipayamak.php';
 require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-ippanel.php';
 require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-mediana.php';
 require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-smsir.php';
+require_once PARSISMS_DIR . 'includes/gateways/class-parsisms-farazsms.php';
 require_once PARSISMS_DIR . 'includes/class-parsisms-variables.php';
 require_once PARSISMS_DIR . 'includes/class-parsisms-events.php';
 require_once PARSISMS_DIR . 'includes/class-parsisms-sender.php';

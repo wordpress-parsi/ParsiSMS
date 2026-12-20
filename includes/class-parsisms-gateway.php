@@ -663,6 +663,7 @@ abstract class ParsiSMS_Gateway {
 				'ippanel'     => 'ParsiSMS_IPPanel',
 				'mediana'     => 'ParsiSMS_Mediana',
 				'smsir'       => 'ParsiSMS_SMSir',
+				'farazsms'    => 'ParsiSMS_Farazsms',
 			)
 		);
 		return array_filter(

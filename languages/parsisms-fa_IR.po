@@ -659,6 +659,18 @@ msgstr "SMS.ir هر قالب جدید را پیش از استفاده بررسی
 msgid "The panel did not delete the template."
 msgstr "پنل قالب را حذف نکرد."
 
+msgid "Faraz SMS"
+msgstr "فراز اس‌ام‌اس"
+
+msgid "Faraz SMS panel → Web service → Access keys."
+msgstr "پنل فراز اس‌ام‌اس ← وب‌سرویس ← کلیدهای دسترسی."
+
+msgid "Leave empty to send from 90008361. Fill it only to send from a line of your own."
+msgstr "اگر خالی بماند، پیامک‌ها از خط ۹۰۰۰۸۳۶۱ ارسال می‌شوند. فقط اگر می‌خواهید از خط خودتان ارسال شود، آن را وارد کنید."
+
+msgid "Faraz SMS reviews every new pattern before it can be used. Your store name must be in the text, not as a variable, and it must not be advertising."
+msgstr "فراز اس‌ام‌اس هر پترن جدید را پیش از استفاده بررسی می‌کند. نام فروشگاه باید در خود متن بیاید، نه به‌صورت متغیر، و متن تبلیغاتی نباشد."
+
 msgid "Pattern-based SMS notifications for WooCommerce orders through Iranian SMS gateways (Kavenegar)."
 msgstr "اطلاع‌رسانی پیامکی سفارش‌های ووکامرس با پترن، از طریق درگاه‌های پیامکی ایرانی (کاوه‌نگار)."
 

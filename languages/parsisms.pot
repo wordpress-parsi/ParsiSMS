@@ -654,6 +654,18 @@ msgstr ""
 msgid "The panel did not delete the template."
 msgstr ""
 
+msgid "Faraz SMS"
+msgstr ""
+
+msgid "Faraz SMS panel → Web service → Access keys."
+msgstr ""
+
+msgid "Leave empty to send from 90008361. Fill it only to send from a line of your own."
+msgstr ""
+
+msgid "Faraz SMS reviews every new pattern before it can be used. Your store name must be in the text, not as a variable, and it must not be advertising."
+msgstr ""
+
 msgid "Pattern-based SMS notifications for WooCommerce orders through Iranian SMS gateways (Kavenegar)."
 msgstr ""
 

@@ -1,6 +1,6 @@
 === ParsiSMS ===
 Contributors: saeedfard, wordpress-parsi
-Tags: sms, woocommerce, پیامک, kavenegar, melipayamak
+Tags: sms, woocommerce, پیامک, kavenegar, melipayamak, farazsms
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -57,6 +57,7 @@ Unlike many SMS plugins, ParsiSMS does not slow your store down.
 * **IPPanel** (Edge API): template list, create, edit and delete rejected templates. Sender line optional.
 * **Mediana**: template list, create, and fetch older templates by code. Sender line optional.
 * **SMS.ir**: template list, create, edit and delete rejected templates.
+* **Faraz SMS**: template list, create, edit and delete rejected templates. Sender line optional.
 * **MeliPayamak** (shared service line): enter the template code and paste its text.
 
 Need another panel? Ask for it in the support forum. Developers can add panels with the `parsisms_gateways` filter.
@@ -87,6 +88,7 @@ Each panel's terms and privacy policy apply to your use of it; you accept them w
 * **IPPanel**: API at https://edge.ippanel.com (sending, balance, templates). Website, terms and privacy: https://ippanel.com/. API documentation: https://ippanelcom.github.io/Edge-Document/
 * **Mediana**: API at https://api.mediana.ir (sending and balance under /sms/v1/, template list and creation under /plugins/v1/). Website, terms and privacy: https://mediana.ir/. API documentation: https://apidoc.mediana.ir/
 * **SMS.ir**: API at https://api.sms.ir (sending, balance, templates). Website, terms and privacy: https://sms.ir/. API documentation: https://sms.ir/rest-api/
+* **Faraz SMS**: API at https://api.iranpayamak.com (sending, balance, patterns). Website, terms and privacy: https://farazsms.com/. API documentation: https://docs.farazsms.com/
 
 == Frequently Asked Questions ==
 
